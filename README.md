@@ -72,6 +72,7 @@
 | [0058-length-of-last-word](https://github.com/notpravi25/leetrep/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/notpravi25/leetrep/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/notpravi25/leetrep/tree/main/0168-excel-sheet-column-title/) | Easy |
+| [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/notpravi25/leetrep/tree/main/0383-ransom-note/) | Easy |
 | [0844-backspace-string-compare](https://github.com/notpravi25/leetrep/tree/main/0844-backspace-string-compare/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/notpravi25/leetrep/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -96,6 +97,7 @@
 | [0001-two-sum](https://github.com/notpravi25/leetrep/tree/main/0001-two-sum/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/notpravi25/leetrep/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0217-contains-duplicate](https://github.com/notpravi25/leetrep/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/notpravi25/leetrep/tree/main/0383-ransom-note/) | Easy |
 | [0496-next-greater-element-i](https://github.com/notpravi25/leetrep/tree/main/0496-next-greater-element-i/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/notpravi25/leetrep/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -156,6 +158,7 @@
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/notpravi25/leetrep/tree/main/0075-sort-colors/) | Medium |
 | [0217-contains-duplicate](https://github.com/notpravi25/leetrep/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
 | [0455-assign-cookies](https://github.com/notpravi25/leetrep/tree/main/0455-assign-cookies/) | Easy |
 | [0881-boats-to-save-people](https://github.com/notpravi25/leetrep/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/notpravi25/leetrep/tree/main/0905-sort-array-by-parity/) | Easy |
