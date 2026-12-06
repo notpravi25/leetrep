@@ -26,6 +26,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/notpravi25/leetrep/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/notpravi25/leetrep/tree/main/0011-container-with-most-water/) | Medium |
+| [0049-group-anagrams](https://github.com/notpravi25/leetrep/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/notpravi25/leetrep/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/notpravi25/leetrep/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/notpravi25/leetrep/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -69,6 +70,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/notpravi25/leetrep/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/notpravi25/leetrep/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/notpravi25/leetrep/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/notpravi25/leetrep/tree/main/0168-excel-sheet-column-title/) | Easy |
@@ -95,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/notpravi25/leetrep/tree/main/0001-two-sum/) | Easy |
+| [0049-group-anagrams](https://github.com/notpravi25/leetrep/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/notpravi25/leetrep/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0217-contains-duplicate](https://github.com/notpravi25/leetrep/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
@@ -156,6 +159,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/notpravi25/leetrep/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/notpravi25/leetrep/tree/main/0075-sort-colors/) | Medium |
 | [0217-contains-duplicate](https://github.com/notpravi25/leetrep/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
