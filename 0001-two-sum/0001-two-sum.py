@@ -1,8 +1,8 @@
 class Solution:
-    def twoSum(self, nums: list[int], target: int) -> list[int]:
-        d={}
-        for i in range(len(nums)):
-            if target-nums[i] not in d:
-                d[nums[i]]=i
-            else:
-                return [i,d[target-nums[i]]]
+    def twoSum(self, nums: list[int], t: int) -> list[int]:
+        hmap={}
+        for i, n in enumerate(nums):
+            hmap[n]=i
+        for i, n in enumerate(nums):
+            if t-n in hmap and hmap[t-n] != i:
+                return [i,hmap[t-n]]
