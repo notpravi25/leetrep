@@ -48,6 +48,7 @@
 | [0682-baseball-game](https://github.com/notpravi25/leetrep/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/notpravi25/leetrep/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/notpravi25/leetrep/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/notpravi25/leetrep/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/notpravi25/leetrep/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/notpravi25/leetrep/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/notpravi25/leetrep/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
@@ -216,6 +217,7 @@
 | [0287-find-the-duplicate-number](https://github.com/notpravi25/leetrep/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0704-binary-search](https://github.com/notpravi25/leetrep/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/notpravi25/leetrep/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/notpravi25/leetrep/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
