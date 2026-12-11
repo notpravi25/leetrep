@@ -48,6 +48,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/notpravi25/leetrep/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/notpravi25/leetrep/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/notpravi25/leetrep/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/notpravi25/leetrep/tree/main/0724-find-pivot-index/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/notpravi25/leetrep/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/notpravi25/leetrep/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/notpravi25/leetrep/tree/main/0881-boats-to-save-people/) | Medium |
@@ -242,6 +243,7 @@
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/notpravi25/leetrep/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/notpravi25/leetrep/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0724-find-pivot-index](https://github.com/notpravi25/leetrep/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/notpravi25/leetrep/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
