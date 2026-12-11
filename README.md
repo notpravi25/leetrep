@@ -45,6 +45,7 @@
 | [0303-range-sum-query-immutable](https://github.com/notpravi25/leetrep/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0455-assign-cookies](https://github.com/notpravi25/leetrep/tree/main/0455-assign-cookies/) | Easy |
 | [0496-next-greater-element-i](https://github.com/notpravi25/leetrep/tree/main/0496-next-greater-element-i/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/notpravi25/leetrep/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/notpravi25/leetrep/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/notpravi25/leetrep/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/notpravi25/leetrep/tree/main/0704-binary-search/) | Easy |
@@ -116,6 +117,7 @@
 | [0242-valid-anagram](https://github.com/notpravi25/leetrep/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/notpravi25/leetrep/tree/main/0383-ransom-note/) | Easy |
 | [0496-next-greater-element-i](https://github.com/notpravi25/leetrep/tree/main/0496-next-greater-element-i/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/notpravi25/leetrep/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/notpravi25/leetrep/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -243,6 +245,7 @@
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/notpravi25/leetrep/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/notpravi25/leetrep/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0560-subarray-sum-equals-k](https://github.com/notpravi25/leetrep/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/notpravi25/leetrep/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/notpravi25/leetrep/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Matrix
